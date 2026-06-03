@@ -1,5 +1,3 @@
-# Gravity-Simulator-Assembly-learning-x86-
-
 # Gravity Simulation in x86-64 Assembly
 
 ## Overview
